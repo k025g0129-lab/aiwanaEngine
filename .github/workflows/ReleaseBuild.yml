@@ -19,7 +19,7 @@ jobs:
 
      - name: Add MsBuild to PATH
        uses: microsoft/setup-msbuild@v3
-         with:
+       with:
            msbuild-architecture: x64
 
      - name: Build
