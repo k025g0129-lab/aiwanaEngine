@@ -16,23 +16,43 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="2D">
+      <UniqueIdentifier>{a4c2039a-2c07-487a-bdcd-d3d255d53726}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="3D">
+      <UniqueIdentifier>{b899cb86-23c4-4894-a769-26d0fbc1bf90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Base">
+      <UniqueIdentifier>{5b8254b5-6929-46c6-bdf3-7b72b4284735}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Debug">
+      <UniqueIdentifier>{9830b3b4-6d93-437e-8281-f5c5de59d825}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Math">
+      <UniqueIdentifier>{61a8eafb-1171-46da-8dbe-00253efe0be1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Effect">
+      <UniqueIdentifier>{4a87373a-6d9c-42d6-a46a-be6e652a11d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene">
+      <UniqueIdentifier>{ed6a6608-915b-46d2-9d68-188d5e0b2dfe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders">
+      <UniqueIdentifier>{ecea27bc-9c27-4d4b-9d27-21ad02d42adb}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <None Include=".editorconfig" />
     <None Include="externals\DirectXTex\DirectXTex_Desktop_2022_Win10.vcxproj" />
-    <None Include="resources\shaders\Object3d.hlsli" />
     <None Include="resources\shaders\Particle.hlsli">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="resources\shaders\Object3d.hlsli">
+      <Filter>shaders</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="DirectXGame\aiwanaEngine\Debug\DebugLog.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="DirectXGame\aiwanaEngine\Math\function.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
     <ClCompile Include="externals\imgui\imgui.cpp">
@@ -59,38 +79,35 @@
     <ClCompile Include="ResourceObject.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
-    <ClCompile Include="DirectXGame\aiwanaEngine\Debug\DebugCamera.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
     <ClCompile Include="Input.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
-    <ClCompile Include="DirectXGame\aiwanaEngine\Base\WinApp.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
-    <ClCompile Include="DirectXGame\aiwanaEngine\Base\DirectXCommon.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
     <ClCompile Include="DirectXGame\aiwanaEngine\2D\Sprite.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>2D</Filter>
     </ClCompile>
     <ClCompile Include="DirectXGame\aiwanaEngine\3D\Object3d.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>3D</Filter>
+    </ClCompile>
+    <ClCompile Include="DirectXGame\aiwanaEngine\Base\DirectXCommon.cpp">
+      <Filter>Base</Filter>
+    </ClCompile>
+    <ClCompile Include="DirectXGame\aiwanaEngine\Base\WinApp.cpp">
+      <Filter>Base</Filter>
+    </ClCompile>
+    <ClCompile Include="DirectXGame\aiwanaEngine\Debug\DebugCamera.cpp">
+      <Filter>Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="DirectXGame\aiwanaEngine\Debug\DebugLog.cpp">
+      <Filter>Debug</Filter>
     </ClCompile>
     <ClCompile Include="DirectXGame\aiwanaEngine\Effect\ParticleSystem.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="DirectXGame\aiwanaEngine\Math\function.cpp">
+      <Filter>Math</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="DirectXGame\aiwanaEngine\Debug\DebugLog.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="DirectXGame\aiwanaEngine\Debug\DebugLogMacro.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="DirectXGame\aiwanaEngine\Math\function.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="externals\imgui\imconfig.h">
       <Filter>imgui</Filter>
     </ClInclude>
@@ -118,36 +135,49 @@
     <ClInclude Include="ResourceObject.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
-    <ClInclude Include="DirectXGame\aiwanaEngine\Debug\DebugCamera.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="Input.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
-    <ClInclude Include="DirectXGame\aiwanaEngine\Base\WinApp.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="DirectXGame\aiwanaEngine\Base\DirectXCommon.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="DirectXGame\aiwanaEngine\2D\Sprite.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>2D</Filter>
     </ClInclude>
     <ClInclude Include="DirectXGame\aiwanaEngine\3D\Object3d.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>3D</Filter>
+    </ClInclude>
+    <ClInclude Include="DirectXGame\aiwanaEngine\Base\WinApp.h">
+      <Filter>Base</Filter>
+    </ClInclude>
+    <ClInclude Include="DirectXGame\aiwanaEngine\Base\DirectXCommon.h">
+      <Filter>Base</Filter>
+    </ClInclude>
+    <ClInclude Include="DirectXGame\aiwanaEngine\Debug\DebugCamera.h">
+      <Filter>Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="DirectXGame\aiwanaEngine\Debug\DebugLog.h">
+      <Filter>Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="DirectXGame\aiwanaEngine\Debug\DebugLogMacro.h">
+      <Filter>Debug</Filter>
     </ClInclude>
     <ClInclude Include="DirectXGame\aiwanaEngine\Effect\ParticleSystem.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="DirectXGame\aiwanaEngine\Math\function.h">
+      <Filter>Math</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <FxCompile Include="resources\shaders\Object3d.PS.hlsl" />
-    <FxCompile Include="resources\shaders\Object3d.VS.hlsl" />
-    <FxCompile Include="resources\shaders\Particle.VS.hlsl">
-      <Filter>ヘッダー ファイル</Filter>
-    </FxCompile>
     <FxCompile Include="resources\shaders\Particle.PS.hlsl">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>shaders</Filter>
+    </FxCompile>
+    <FxCompile Include="resources\shaders\Particle.VS.hlsl">
+      <Filter>shaders</Filter>
+    </FxCompile>
+    <FxCompile Include="resources\shaders\Object3d.PS.hlsl">
+      <Filter>shaders</Filter>
+    </FxCompile>
+    <FxCompile Include="resources\shaders\Object3d.VS.hlsl">
+      <Filter>shaders</Filter>
     </FxCompile>
   </ItemGroup>
   <ItemGroup>
