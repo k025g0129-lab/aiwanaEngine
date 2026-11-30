@@ -6,8 +6,8 @@ on:
       - master
 
 env:
-SOLUTION_FILE_PATH: project/DirectXGame.slnx
-CONFIGURATION: Debug
+  SOLUTION_FILE_PATH: project/DirectXGame.slnx
+  CONFIGURATION: Debug
 
 jobs:
   build:
