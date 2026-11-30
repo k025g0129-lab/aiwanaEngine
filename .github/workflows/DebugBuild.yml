@@ -6,8 +6,8 @@ on:
       - master
 
 env:
-SOLUTION_FILE_PATH: project/DirectXGame.slnx
-CONFIGURATION: Debug
+  SOLUTION_FILE_PATH: project/DirectXGame.slnx
+  CONFIGURATION: Debug
 
 jobs:
   build:
@@ -19,9 +19,9 @@ jobs:
 
      - name: Add MsBuild to PATH
        uses: microsoft/setup-msbuild@v3
-         with:
+       with:
            msbuild-architecture: x64
 
      - name: Build
        run: |
-           msbuild ${{env.SOLUTION_FILE_PATH}} /p:Platfrom = x64,Configuration=${{env.CONFIGURATION}}
+           msbuild ${{env.SOLUTION_FILE_PATH}} /p:Platform = x64 /p:Configuration=${{env.CONFIGURATION}}
