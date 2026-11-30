@@ -6,8 +6,8 @@ on:
       - master
 
 env:
-SOLUTION_FILE_PATH: project/DirectXGame.slnx
-CONFIGURATION: Release
+  SOLUTION_FILE_PATH: project/DirectXGame.slnx
+  CONFIGURATION: Release
 
 jobs:
   build:
